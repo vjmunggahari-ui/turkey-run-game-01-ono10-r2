@@ -1,0 +1,12 @@
+/* Turkey Run — page chrome only; the game draws itself on the canvas. */
+html, body { margin: 0; padding: 0; background: #1a0f1e; }
+#wrap { max-width: 1280px; margin: 0 auto; }
+#game { display: block; width: 100%; height: auto; background: #2b1d3a; }
+#touch { display: none; gap: 10px; padding: 10px; justify-content: center; }
+#touch button {
+  font: bold 18px monospace; color: #ffe9a0; background: #4a2b4a;
+  border: 2px solid #e8b64c; border-radius: 8px; padding: 14px 22px;
+  touch-action: none; user-select: none;
+}
+#touch button:active { background: #e8b64c; color: #241428; }
+#selftest-results { display: none; }
